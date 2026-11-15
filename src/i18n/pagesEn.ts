@@ -998,6 +998,93 @@ export const pagesEn = {
     empty: 'No articles have been published yet. We will share official news here when it is confirmed.',
     articles: [
       {
+        id: 'platform-access-november-2026',
+        date: '15 November 2026',
+        location: 'Kota Kinabalu, Sabah',
+        categories: ['platform', 'korporat'],
+        title: '12Gig Is Now Available on Google Play, the Apple App Store, and 12gig.com',
+        excerpt:
+          'The local services platform 12Gig can now be downloaded on Google Play and the Apple App Store, and used through 12gig.com and Google search.',
+        image: '/news/access-nov-2026.jpg',
+        imageAlt:
+          '12Gig on a laptop and phone, available through Google Play, the Apple App Store, and 12gig.com',
+        intro: [
+          'KOTA KINABALU, 15 November 2026 – The local services platform 12Gig is now available on Google Play, the Apple App Store, and the website 12gig.com, which can also be found through Google search.',
+          'Availability across these three channels marks an important phase in 12Gig’s development. Android and iPhone users can now download the app from their respective stores, while others can use the platform directly through the website.',
+          'This milestone is not the end point. It is the foundation for a larger effort to build a local services market with active service providers, real users, and ongoing transactions.',
+        ],
+        sections: [
+          {
+            title: 'Beginning with the question of “no fish to fish”',
+            image: '/news/skills-opportunities.jpg',
+            imageAlt: 'Local skilled work beside digital work, with the Malaysian flag in the background',
+            paras: [
+              'The early idea for 12Gig was shaped by a question raised by Professor Rem Dambul through the idea of “**no fish to fish**”.',
+              'That idea raises a more basic question. People can be given training, skills, and encouragement to work, but what economic space is available for them to use those skills and earn an income?',
+              'Someone may have been taught how to “fish”. Yet if opportunity, demand, and a market channel are not available, that skill is still difficult to turn into income.',
+              'That question became one of the early inspirations for building 12Gig. The platform was built as a space that connects people who have skills or offer services with users who need those services.',
+              '12Gig does not claim to be a complete answer to the question of “**no fish to fish**”. Local economic development involves many things, including suitable skills, purchasing power, market demand, user confidence, and support from government, industry, and the community.',
+              '12Gig can, however, be part of that ecosystem by providing a digital channel so that local skills and services are easier to find, assess, and book.',
+            ],
+          },
+          {
+            title: 'From an idea to a platform',
+            image: '/news/idea-to-platform.jpg',
+            imageAlt: 'The 12Gig team reviewing the website and mobile app during product development',
+            paras: [
+              'Development of 12Gig began with a simple but important question. How can someone with a skill offer that service without owning business premises, a large marketing budget, or a wide customer network?',
+              'From that question, 12Gig was shaped as a services marketplace that brings together two main groups. A Gigger is a person who offers a skill or service, while a User is someone who searches for and books that service.',
+              'In the early phase, the focus was on building the platform structure, registration, service listings, and the booking flow. A web platform was built first to test the concept and understand how Giggers and Users interact in one system.',
+              'Development then continued through improvements to features, payment, and the user experience. Feedback from early users and field programmes helped 12Gig identify what needed to be clearer, including registration, service descriptions, and the steps to a first booking.',
+              '12Gig now enters a new phase, with the platform available through the Android app, the iPhone app, and the website.',
+            ],
+          },
+          {
+            title: 'Opening space for local services',
+            image: '/news/local-services.jpg',
+            imageAlt:
+              'A range of local 12Gig services, from home maintenance and cleaning to digital work, lifestyle, and professional skills',
+            paras: [
+              '12Gig was built to host many kinds of services, from home maintenance and daily help to creative, digital, and professional skills.',
+              'Through the platform, a Gigger can open an account, build a profile, and list services with a set price. A User can search for providers, view the information available, and make a booking through the platform.',
+              '12Gig on Google Play, the Apple App Store, and Google search gives people more ways to reach the platform according to their device and habits.',
+              'Technology alone will not create economic activity. The platform only gains value when Giggers actively offer services that are needed and Users choose to book through the system.',
+              'For that reason, the next phase cannot be measured by downloads alone. 12Gig’s focus is to increase market activity, help Giggers reach a first booking, and encourage more people to consider services offered by local talent.',
+            ],
+          },
+          {
+            title: 'Growing within a gig ecosystem that is increasingly protected',
+            paras: [
+              '12Gig’s development is also taking place as the position of gig workers in Malaysia gains greater recognition in law and social protection.',
+              'The Gig Workers Act 2025 [Act 872], which came into force on 31 March 2026, provides a clearer framework for the rights and protection of gig workers. The Act covers service agreements, dispute resolution, occupational safety and health, social security protection, and the establishment of the Gig Workers Tribunal.',
+              'On social protection, gig workers who receive income through a platform provider are required to contribute under the Self-Employment Social Security Scheme, LINDUNG Kendiri PERKESO. Under the current framework, the platform provider is responsible for managing the deduction and payment of those contributions to PERKESO on behalf of the gig worker.',
+              'The scheme provides protection against self-employment contingencies, including accidents or occupational diseases that occur while a person is carrying out related work. The protection received is subject to registration, contribution records, and the conditions set by PERKESO.',
+              'This development shows that the role of a gig platform goes beyond matching service providers with users. A platform also needs to build systems and operating processes that align with legal responsibilities, social protection, and the welfare of gig workers.',
+              'For 12Gig, this change is an important direction in building a services ecosystem that is more orderly, safer, and trusted by both Giggers and Users.',
+            ],
+          },
+          {
+            title: 'Part of the people’s economy',
+            image: '/news/peoples-economy.jpg',
+            imageAlt: '12Gig service providers together under the aspiration of The People’s Economy',
+            paras: [
+              '12Gig carries the aspiration of “The People’s Economy”, an economy that gives more people room to take part based on their skills, time, and ability.',
+              'The platform is still being developed. Much remains to be improved, market trust has to be built, and the number of transactions has to grow consistently.',
+              'Even so, 12Gig’s presence on Google Play, the Apple App Store, and the website provides a stronger base for continuing the work of building economic activity around local services.',
+              'People can now find 12Gig on Google Play or the Apple App Store. The platform can also be used directly at 12gig.com, or found through Google search.',
+            ],
+          },
+        ],
+        facts: [
+          { label: 'Channels', value: 'Google Play, Apple App Store, 12gig.com' },
+          { label: 'Discovery', value: 'Google search' },
+          { label: 'Date', value: '15 November 2026' },
+          { label: 'Location', value: 'Kota Kinabalu' },
+        ],
+        signoff: '12Gig',
+        tagline: "The People's Economy.",
+      },
+      {
         id: 'google-play-review-september-2026',
         date: '25 September 2026',
         location: 'Kota Kinabalu, Sabah',

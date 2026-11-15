@@ -998,6 +998,94 @@ export const pagesMs = {
     empty: 'Tiada artikel yang diterbitkan lagi. Kami akan berkongsi berita rasmi di sini apabila ia disahkan.',
     articles: [
       {
+        id: 'platform-access-november-2026',
+        date: '15 November 2026',
+        location: 'Kota Kinabalu, Sabah',
+        categories: ['platform', 'korporat'],
+        title: '12Gig Kini Boleh Diakses Melalui Google Play, Apple App Store dan 12gig.com',
+        excerpt:
+          'Platform perkhidmatan tempatan 12Gig kini boleh dimuat turun di Google Play dan Apple App Store, serta digunakan melalui 12gig.com dan carian Google.',
+        image: '/news/access-nov-2026.jpg',
+        imageAlt:
+          'Paparan 12Gig di komputer riba dan telefon, tersedia melalui Google Play, Apple App Store dan 12gig.com',
+        intro: [
+          'KOTA KINABALU, 15 November 2026 - Platform perkhidmatan tempatan 12Gig kini boleh diakses melalui Google Play, Apple App Store dan laman web 12gig.com, yang turut boleh ditemukan melalui carian Google.',
+          'Ketersediaan di ketiga-tiga saluran ini menandakan satu fasa penting dalam perjalanan pembangunan 12Gig. Pengguna Android dan iPhone kini boleh memuat turun aplikasi melalui gedung aplikasi masing-masing, manakala pengguna lain boleh terus menggunakan platform melalui laman web.',
+          'Namun, pencapaian ini bukan titik akhir. Ia menjadi asas kepada usaha yang lebih besar untuk membina sebuah pasaran perkhidmatan tempatan yang mempunyai penyedia perkhidmatan aktif, pengguna sebenar dan transaksi yang berterusan.',
+        ],
+        sections: [
+          {
+            title: 'Bermula daripada persoalan “no fish to fish”',
+            image: '/news/skills-opportunities.jpg',
+            imageAlt:
+              'Kemahiran tempatan dan kerja digital berdampingan, dengan bendera Malaysia di latar belakang',
+            paras: [
+              'Idea awal 12Gig dipengaruhi oleh satu persoalan yang pernah dibangkitkan oleh Profesor Rem Dambul melalui gagasan “**no fish to fish**”.',
+              'Gagasan tersebut menimbulkan satu persoalan yang lebih asas. Masyarakat boleh diberikan latihan, kemahiran dan dorongan untuk berusaha, tetapi apakah ruang ekonomi yang tersedia untuk mereka menggunakan kemahiran tersebut dan memperoleh pendapatan?',
+              'Seseorang mungkin telah diajar “memancing”. Namun, jika peluang, permintaan dan saluran pasaran tidak tersedia, kemahiran itu masih sukar diterjemahkan kepada pendapatan.',
+              'Persoalan tersebut menjadi antara inspirasi awal pembangunan 12Gig. Platform ini dibina sebagai ruang yang menghubungkan individu yang mempunyai kemahiran atau menawarkan perkhidmatan dengan pengguna yang memerlukan perkhidmatan berkenaan.',
+              '12Gig tidak mendakwa sebagai jawapan menyeluruh kepada persoalan “**no fish to fish**”. Pembangunan ekonomi tempatan melibatkan banyak perkara, termasuk kemahiran yang bersesuaian, kuasa beli masyarakat, permintaan pasaran, keyakinan pengguna serta sokongan daripada kerajaan, industri dan komuniti.',
+              'Namun, 12Gig boleh menjadi sebahagian daripada ekosistem tersebut dengan menyediakan saluran digital agar kemahiran dan perkhidmatan tempatan lebih mudah ditemukan, dinilai dan ditempah oleh pengguna.',
+            ],
+          },
+          {
+            title: 'Daripada idea kepada platform',
+            image: '/news/idea-to-platform.jpg',
+            imageAlt: 'Pasukan 12Gig membincangkan laman web dan aplikasi semasa sesi pembangunan produk',
+            paras: [
+              'Pembangunan 12Gig bermula dengan satu persoalan yang mudah tetapi penting. Bagaimanakah seseorang yang mempunyai kemahiran boleh menawarkan perkhidmatannya tanpa perlu memiliki premis perniagaan, modal pemasaran yang besar atau jaringan pelanggan yang luas?',
+              'Daripada persoalan itu, konsep 12Gig dibentuk sebagai pasaran perkhidmatan yang mempertemukan dua kumpulan utama. Gigger ialah individu yang menawarkan kemahiran atau perkhidmatan, manakala User ialah pengguna yang mencari dan menempah perkhidmatan tersebut.',
+              'Pada fasa awal, tumpuan diberikan kepada pembentukan struktur platform, proses pendaftaran, penyenaraian perkhidmatan dan aliran tempahan. Platform berasaskan web dibangunkan terlebih dahulu untuk menguji konsep serta memahami cara Gigger dan User berinteraksi dalam satu sistem.',
+              'Pembangunan kemudiannya diteruskan melalui penambahbaikan fungsi, proses pembayaran dan pengalaman pengguna. Maklum balas daripada pengguna awal serta program lapangan membantu 12Gig mengenal pasti bahagian yang perlu diperjelas, termasuk proses pendaftaran, penerangan perkhidmatan dan langkah mendapatkan tempahan pertama.',
+              'Kini, 12Gig memasuki fasa baharu apabila platform boleh diakses melalui aplikasi Android, aplikasi iPhone dan laman web.',
+            ],
+          },
+          {
+            title: 'Membuka ruang kepada perkhidmatan tempatan',
+            image: '/news/local-services.jpg',
+            imageAlt:
+              'Pelbagai perkhidmatan tempatan 12Gig, daripada penyelenggaraan rumah dan pembersihan kepada kerja digital, gaya hidup dan kemahiran profesional',
+            paras: [
+              '12Gig dibangunkan untuk menempatkan pelbagai bentuk perkhidmatan, daripada penyelenggaraan rumah dan bantuan harian kepada perkhidmatan kreatif, digital serta kemahiran profesional.',
+              'Melalui platform ini, Gigger boleh membuka akaun, membina profil dan menyenaraikan perkhidmatan berserta harga yang ditetapkan. User pula boleh mencari penyedia perkhidmatan, melihat maklumat yang tersedia dan membuat tempahan melalui platform.',
+              'Kehadiran 12Gig di Google Play, Apple App Store dan carian Google memberikan lebih banyak pilihan kepada masyarakat untuk mengakses platform mengikut peranti serta kebiasaan masing-masing.',
+              'Teknologi sahaja tidak akan mewujudkan aktiviti ekonomi. Nilai platform hanya terbentuk apabila Gigger aktif menawarkan perkhidmatan yang diperlukan dan User memilih untuk membuat tempahan melalui sistem.',
+              'Atas sebab itu, fasa seterusnya tidak boleh diukur berdasarkan jumlah muat turun semata-mata. Tumpuan 12Gig ialah meningkatkan aktiviti pasaran, membantu Gigger menuju tempahan pertama dan menggalakkan lebih ramai pengguna mempertimbangkan perkhidmatan yang ditawarkan oleh tenaga tempatan.',
+            ],
+          },
+          {
+            title: 'Berkembang dalam ekosistem gig yang semakin dilindungi',
+            paras: [
+              'Pembangunan 12Gig turut berlaku ketika kedudukan pekerja gig di Malaysia semakin mendapat pengiktirafan dari sudut undang-undang dan perlindungan sosial.',
+              'Akta Pekerja Gig 2025 [Akta 872], yang mula berkuat kuasa pada 31 Mac 2026, menyediakan kerangka yang lebih jelas mengenai hak dan perlindungan pekerja gig. Akta tersebut merangkumi perjanjian perkhidmatan, mekanisme penyelesaian pertikaian, keselamatan dan kesihatan pekerjaan, perlindungan keselamatan sosial serta penubuhan Tribunal Pekerja Gig.',
+              'Dalam aspek perlindungan sosial, pekerja gig yang menerima pendapatan melalui penyedia platform diwajibkan mencarum di bawah Skim Keselamatan Sosial Pekerjaan Sendiri, LINDUNG Kendiri PERKESO. Berdasarkan kerangka semasa, penyedia platform bertanggungjawab menguruskan potongan dan pembayaran caruman berkenaan kepada PERKESO bagi pihak pekerja gig.',
+              'Skim tersebut menyediakan perlindungan terhadap bencana pekerjaan sendiri, termasuk kemalangan atau penyakit pekerjaan yang berlaku ketika seseorang menjalankan aktiviti pekerjaan berkaitan. Perlindungan yang diterima tertakluk kepada pendaftaran, rekod caruman dan syarat yang ditetapkan oleh PERKESO.',
+              'Perkembangan ini menunjukkan bahawa peranan platform gig melangkaui fungsi mempertemukan penyedia perkhidmatan dengan pengguna. Platform juga perlu membangunkan sistem dan proses operasi yang selaras dengan tanggungjawab perundangan, perlindungan sosial serta kebajikan pekerja gig.',
+              'Bagi 12Gig, perubahan ini menjadi arah penting dalam membangunkan sebuah ekosistem perkhidmatan yang lebih teratur, selamat dan dipercayai oleh Gigger serta User.',
+            ],
+          },
+          {
+            title: 'Sebahagian daripada ekonomi rakyat',
+            image: '/news/peoples-economy.jpg',
+            imageAlt: 'Penyedia perkhidmatan 12Gig bersama di bawah aspirasi The People’s Economy',
+            paras: [
+              '12Gig membawa aspirasi “The People’s Economy”, iaitu sebuah ekonomi yang memberi ruang kepada lebih ramai individu untuk mengambil bahagian berdasarkan kemahiran, masa dan kemampuan mereka.',
+              'Platform ini masih melalui proses pembangunan. Banyak perkara perlu diperbaiki, kepercayaan pasaran perlu dibina dan jumlah transaksi perlu ditingkatkan secara konsisten.',
+              'Namun, kewujudan 12Gig di Google Play, Apple App Store dan laman web memberikan asas yang lebih kukuh untuk meneruskan usaha membangunkan aktiviti ekonomi berasaskan perkhidmatan tempatan.',
+              'Orang ramai kini boleh mencari 12Gig di Google Play atau Apple App Store. Platform ini juga boleh diakses terus melalui 12gig.com atau ditemukan melalui carian Google.',
+            ],
+          },
+        ],
+        facts: [
+          { label: 'Saluran', value: 'Google Play, Apple App Store, 12gig.com' },
+          { label: 'Carian', value: 'Google' },
+          { label: 'Tarikh', value: '15 November 2026' },
+          { label: 'Lokasi', value: 'Kota Kinabalu' },
+        ],
+        signoff: '12Gig',
+        tagline: "The People's Economy.",
+      },
+      {
         id: 'google-play-review-september-2026',
         date: '25 September 2026',
         location: 'Kota Kinabalu, Sabah',

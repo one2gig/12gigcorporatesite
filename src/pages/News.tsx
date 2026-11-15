@@ -6,6 +6,19 @@ import { PageHero, SectionBlock } from '../components/PageChrome';
 import { useI18n } from '../i18n/I18nProvider';
 import { CONTACT_EMAIL, SOCIAL } from '../lib/site';
 
+function renderInline(text: string) {
+  return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) => {
+    if (part.startsWith('**') && part.endsWith('**')) {
+      return (
+        <strong key={index} className="font-semibold text-foreground">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    return part;
+  });
+}
+
 export default function News() {
   const { t } = useI18n();
   const p = t.news;
@@ -99,9 +112,22 @@ export default function News() {
                 {article.sections.map((section) => (
                   <div key={section.title} className="space-y-4">
                     <h4 className="text-xl font-bold tracking-tight">{section.title}</h4>
+                    {'image' in section && section.image ? (
+                      <figure className="overflow-hidden rounded-2xl border bg-muted/20">
+                        <img
+                          src={section.image}
+                          alt={
+                            'imageAlt' in section && section.imageAlt
+                              ? section.imageAlt
+                              : section.title
+                          }
+                          className="h-auto w-full object-cover"
+                        />
+                      </figure>
+                    ) : null}
                     {section.paras.map((para) => (
                       <p key={para} className="leading-relaxed text-muted-foreground">
-                        {para}
+                        {renderInline(para)}
                       </p>
                     ))}
                   </div>
