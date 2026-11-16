@@ -6,13 +6,30 @@ import { PageHero, SectionBlock } from '../components/PageChrome';
 import { useI18n } from '../i18n/I18nProvider';
 import { CONTACT_EMAIL, SOCIAL } from '../lib/site';
 
-function renderInline(text: string) {
-  return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) => {
+function renderInline(text: string, inheritColor = false) {
+  return text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g).map((part, index) => {
     if (part.startsWith('**') && part.endsWith('**')) {
       return (
-        <strong key={index} className="font-semibold text-foreground">
+        <strong
+          key={index}
+          className={inheritColor ? 'font-semibold' : 'font-semibold text-foreground'}
+        >
           {part.slice(2, -2)}
         </strong>
+      );
+    }
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) {
+      return (
+        <a
+          key={index}
+          href={link[2]}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary"
+        >
+          {renderInline(link[1], true)}
+        </a>
       );
     }
     return part;

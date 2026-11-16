@@ -1020,11 +1020,11 @@ export const pagesMs = {
             imageAlt:
               'Kemahiran tempatan dan kerja digital berdampingan, dengan bendera Malaysia di latar belakang',
             paras: [
-              'Idea awal 12Gig dipengaruhi oleh satu persoalan yang pernah dibangkitkan oleh Profesor Rem Dambul melalui gagasan “**no fish to fish**”.',
-              'Gagasan tersebut menimbulkan satu persoalan yang lebih asas. Masyarakat boleh diberikan latihan, kemahiran dan dorongan untuk berusaha, tetapi apakah ruang ekonomi yang tersedia untuk mereka menggunakan kemahiran tersebut dan memperoleh pendapatan?',
+              'Idea awal 12Gig dipengaruhi oleh satu persoalan yang pernah dibangkitkan oleh [Profesor Rem Dambul](https://www.linkedin.com/in/ramzah-dambul-8a5a7036/) melalui falsafah “[**no fish to fish**](https://www.facebook.com/share/v/18ri6K6aF3/)”.',
+              'Falsafah tersebut menimbulkan satu persoalan yang lebih asas. Masyarakat boleh diberikan latihan, kemahiran dan dorongan untuk berusaha, tetapi apakah ruang ekonomi yang tersedia untuk mereka menggunakan kemahiran tersebut dan memperoleh pendapatan?',
               'Seseorang mungkin telah diajar “memancing”. Namun, jika peluang, permintaan dan saluran pasaran tidak tersedia, kemahiran itu masih sukar diterjemahkan kepada pendapatan.',
               'Persoalan tersebut menjadi antara inspirasi awal pembangunan 12Gig. Platform ini dibina sebagai ruang yang menghubungkan individu yang mempunyai kemahiran atau menawarkan perkhidmatan dengan pengguna yang memerlukan perkhidmatan berkenaan.',
-              '12Gig tidak mendakwa sebagai jawapan menyeluruh kepada persoalan “**no fish to fish**”. Pembangunan ekonomi tempatan melibatkan banyak perkara, termasuk kemahiran yang bersesuaian, kuasa beli masyarakat, permintaan pasaran, keyakinan pengguna serta sokongan daripada kerajaan, industri dan komuniti.',
+              '12Gig tidak mendakwa sebagai jawapan menyeluruh kepada persoalan “[**no fish to fish**](https://www.facebook.com/share/v/1CQrHtaSpV/)”. Pembangunan ekonomi tempatan melibatkan banyak perkara, termasuk kemahiran yang bersesuaian, kuasa beli masyarakat, permintaan pasaran, keyakinan pengguna serta sokongan daripada kerajaan, industri dan komuniti.',
               'Namun, 12Gig boleh menjadi sebahagian daripada ekosistem tersebut dengan menyediakan saluran digital agar kemahiran dan perkhidmatan tempatan lebih mudah ditemukan, dinilai dan ditempah oleh pengguna.',
             ],
           },
