@@ -2135,4 +2135,11 @@ export const pagesMs = {
     pdfFooterUrl: '12gig.my/profil-syarikat',
     pdfPageLabel: 'Halaman',
   },
+  appDownload: {
+    title: 'Muat turun aplikasi 12Gig',
+    subtitle: 'Dapatkan aplikasi di telefon anda melalui App Store atau Google Play.',
+    appStore: 'Muat turun di App Store',
+    playStore: 'Dapatkannya di Google Play',
+    footerLink: 'Muat Turun Aplikasi',
+  },
 };

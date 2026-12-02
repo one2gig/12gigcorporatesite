@@ -1,5 +1,8 @@
 export const GIGGER_AUTH_URL = 'https://12gig.com/auth';
 export const MARKETPLACE_URL = 'https://12gig.com/';
+export const APP_STORE_URL = 'https://apps.apple.com/my/app/12gig/id6831439099';
+export const PLAY_STORE_URL =
+  'https://play.google.com/store/apps/details?id=com.gig12.app&pcampaignid=web_share';
 export const CONTACT_EMAIL = 'contact@12gig.com';
 export const WHATSAPP_URL = 'https://wa.me/60123977896';
 export const WHATSAPP_DISPLAY = '+60 12-397 7896';

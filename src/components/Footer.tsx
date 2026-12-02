@@ -71,6 +71,7 @@ export function Footer() {
               <li><NavLink to="/for-users" className={linkClass}>{t.nav.forUsers}</NavLink></li>
               <li><NavLink to="/for-organisasi" className={linkClass}>{t.nav.forOrganisasi}</NavLink></li>
               <li><NavLink to="/how-it-works" className={linkClass}>{t.nav.howItWorks}</NavLink></li>
+              <li><NavLink to="/app" className={linkClass}>{t.appDownload.footerLink}</NavLink></li>
               <li>
                 <a href={MARKETPLACE_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>
                   {t.nav.openPlatform}

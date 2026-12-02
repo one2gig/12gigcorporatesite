@@ -2134,4 +2134,11 @@ export const pagesEn = {
     pdfFooterUrl: '12gig.my/en/company-profile',
     pdfPageLabel: 'Page',
   },
+  appDownload: {
+    title: 'Download the 12Gig app',
+    subtitle: 'Get the app on your phone from the App Store or Google Play.',
+    appStore: 'Download on the App Store',
+    playStore: 'Get it on Google Play',
+    footerLink: 'Download the App',
+  },
 };

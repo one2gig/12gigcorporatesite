@@ -21,6 +21,7 @@ import Partnerships from './pages/Partnerships';
 import News from './pages/News';
 import Story from './pages/Story';
 import Beta from './pages/Beta';
+import AppDownload from './pages/AppDownload';
 import Privacy from './pages/Privacy';
 import Terms from './pages/Terms';
 import CookieSettings from './pages/CookieSettings';
@@ -80,6 +81,7 @@ function AppRoutes() {
           <Route path="/stories" element={<Story />} />
           <Route path="/stories/:slug" element={<Story />} />
           <Route path="/beta" element={<Beta />} />
+          <Route path="/app" element={<AppDownload />} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/terms" element={<Terms />} />
