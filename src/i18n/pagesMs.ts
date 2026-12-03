@@ -2141,5 +2141,12 @@ export const pagesMs = {
     appStore: 'Muat turun di App Store',
     playStore: 'Dapatkannya di Google Play',
     footerLink: 'Muat Turun Aplikasi',
+    promoAlts: [
+      'Ajak rakan, peluang menang cabutan bertuah 12Gig',
+      'Bila rujukan dikira layak: daftar dengan kod, cipta profil Gigger, lengkapkan KYC',
+      'Tiga rujukan layak dapat baucar RM10',
+      'Semak ganjaran baucar dan syiling dalam aplikasi',
+      'Mula kongsi kod rujukan anda dari profil',
+    ],
   },
 };

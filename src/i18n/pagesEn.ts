@@ -2140,5 +2140,12 @@ export const pagesEn = {
     appStore: 'Download on the App Store',
     playStore: 'Get it on Google Play',
     footerLink: 'Download the App',
+    promoAlts: [
+      'Invite friends for a chance to win a 12Gig lucky-draw motorcycle, iPhone, or cash',
+      'A referral counts after they register with your code, create a Gigger profile, and complete KYC',
+      'Three eligible referrals earn an RM10 voucher',
+      'Check your rewards: vouchers and coins in the app',
+      'Share your referral code from your profile',
+    ],
   },
 };

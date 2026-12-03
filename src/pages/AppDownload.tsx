@@ -1,7 +1,16 @@
 import React from 'react';
 import { SiteLogo } from '@/components/SiteLogo';
+import { cn } from '@/lib/utils';
 import { useI18n } from '../i18n/I18nProvider';
 import { APP_STORE_URL, PLAY_STORE_URL } from '../lib/site';
+
+const PROMO_SLIDES = [
+  '/app/lucky1.jpeg',
+  '/app/lucky2.jpeg',
+  '/app/lucky3.jpeg',
+  '/app/lucky4.jpeg',
+  '/app/lucky5.jpeg',
+] as const;
 
 function isAndroidDevice() {
   if (typeof navigator === 'undefined') return false;
@@ -48,6 +57,93 @@ function PlayStoreBadge({ label }: { label: string }) {
   );
 }
 
+function PromoCarousel({ alts }: { alts: readonly string[] }) {
+  const scrollerRef = React.useRef<HTMLDivElement>(null);
+  const indexRef = React.useRef(0);
+  const pausedRef = React.useRef(false);
+  const [index, setIndex] = React.useState(0);
+
+  const goTo = React.useCallback((next: number) => {
+    const scroller = scrollerRef.current;
+    if (!scroller) return;
+    scroller.scrollTo({ left: next * scroller.clientWidth, behavior: 'smooth' });
+  }, []);
+
+  React.useEffect(() => {
+    indexRef.current = index;
+  }, [index]);
+
+  React.useEffect(() => {
+    const scroller = scrollerRef.current;
+    if (!scroller) return;
+
+    const onScroll = () => {
+      const next = Math.round(scroller.scrollLeft / scroller.clientWidth);
+      const clamped = Math.min(PROMO_SLIDES.length - 1, Math.max(0, next));
+      setIndex(clamped);
+    };
+
+    scroller.addEventListener('scroll', onScroll, { passive: true });
+    return () => scroller.removeEventListener('scroll', onScroll);
+  }, []);
+
+  React.useEffect(() => {
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (media.matches) return;
+
+    const timer = window.setInterval(() => {
+      if (pausedRef.current) return;
+      goTo((indexRef.current + 1) % PROMO_SLIDES.length);
+    }, 5000);
+
+    return () => window.clearInterval(timer);
+  }, [goTo]);
+
+  const pause = () => {
+    pausedRef.current = true;
+  };
+  const resume = () => {
+    pausedRef.current = false;
+  };
+
+  return (
+    <div
+      className="w-full space-y-3"
+      onPointerDown={pause}
+      onPointerUp={resume}
+      onPointerCancel={resume}
+      onMouseEnter={pause}
+      onMouseLeave={resume}
+    >
+      <div
+        ref={scrollerRef}
+        className="flex snap-x snap-mandatory overflow-x-auto rounded-2xl border bg-background [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {PROMO_SLIDES.map((src, i) => (
+          <div key={src} className="aspect-square w-full min-w-full shrink-0 snap-center">
+            <img src={src} alt={alts[i] ?? ''} className="h-full w-full object-contain" />
+          </div>
+        ))}
+      </div>
+      <div className="flex items-center justify-center gap-2">
+        {PROMO_SLIDES.map((src, i) => (
+          <button
+            key={src}
+            type="button"
+            aria-label={alts[i]}
+            aria-current={i === index ? true : undefined}
+            className={cn(
+              'h-2 rounded-full transition-all',
+              i === index ? 'w-5 bg-primary' : 'w-2 bg-muted-foreground/35'
+            )}
+            onClick={() => goTo(i)}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function AppDownload() {
   const { t } = useI18n();
   const p = t.appDownload;
@@ -85,6 +181,7 @@ export default function AppDownload() {
             </a>
           ))}
         </div>
+        <PromoCarousel alts={p.promoAlts} />
       </div>
     </div>
   );
