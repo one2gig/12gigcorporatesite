@@ -2141,11 +2141,12 @@ export const pagesEn = {
     playStore: 'Get it on Google Play',
     footerLink: 'Download the App',
     promoAlts: [
-      'Invite friends for a chance to win a 12Gig lucky-draw motorcycle, iPhone, or cash',
-      'A referral counts after they register with your code, create a Gigger profile, and complete KYC',
-      'Three eligible referrals earn an RM10 voucher',
-      'Check your rewards: vouchers and coins in the app',
-      'Share your referral code from your profile',
+      'Invite friends for a chance to win a 12Gig lucky-draw motorcycle, iPhone, or cash, 1 January to 31 March 2027',
+      '12Gig rewards programme: refer friends, complete bookings for fee discounts, earn points, and join the lucky draw',
+      'Three eligible referrals earn an RM10 cashback voucher',
+      'Complete bookings to unlock platform-fee discount vouchers',
+      'Earn 1 reward point for every RM1 of eligible spending',
+      'Five eligible referrals equal one lucky-draw entry, up to four entries per quarter',
     ],
   },
 };

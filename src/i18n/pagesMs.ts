@@ -2142,11 +2142,12 @@ export const pagesMs = {
     playStore: 'Dapatkannya di Google Play',
     footerLink: 'Muat Turun Aplikasi',
     promoAlts: [
-      'Ajak rakan, peluang menang cabutan bertuah 12Gig',
-      'Bila rujukan dikira layak: daftar dengan kod, cipta profil Gigger, lengkapkan KYC',
-      'Tiga rujukan layak dapat baucar RM10',
-      'Semak ganjaran baucar dan syiling dalam aplikasi',
-      'Mula kongsi kod rujukan anda dari profil',
+      'Ajak rakan, berpeluang menang cabutan bertuah 12Gig dari 1 Januari hingga 31 Mac 2027',
+      'Program ganjaran 12Gig: rujuk rakan, lengkapkan tempahan untuk diskaun, kumpul mata, dan sertai cabutan',
+      'Tiga rujukan layak dapat baucar pulangan tunai RM10',
+      'Lengkapkan tempahan untuk baucar diskaun yuran platform',
+      'RM1 perbelanjaan layak bersamaan 1 Mata Ganjaran',
+      'Lima rujukan layak bersamaan 1 penyertaan cabutan bertuah, maksimum 4 setiap suku tahun',
     ],
   },
 };

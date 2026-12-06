@@ -5,11 +5,12 @@ import { useI18n } from '../i18n/I18nProvider';
 import { APP_STORE_URL, PLAY_STORE_URL } from '../lib/site';
 
 const PROMO_SLIDES = [
-  '/app/lucky1.jpeg',
-  '/app/lucky2.jpeg',
-  '/app/lucky3.jpeg',
-  '/app/lucky4.jpeg',
-  '/app/lucky5.jpeg',
+  '/app/luck1.jpeg',
+  '/app/luck2.jpeg',
+  '/app/luck3.jpeg',
+  '/app/luck4.jpeg',
+  '/app/luck5.jpeg',
+  '/app/luck6.jpeg',
 ] as const;
 
 function isAndroidDevice() {
@@ -120,7 +121,7 @@ function PromoCarousel({ alts }: { alts: readonly string[] }) {
         className="flex snap-x snap-mandatory overflow-x-auto rounded-2xl border bg-background [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
       >
         {PROMO_SLIDES.map((src, i) => (
-          <div key={src} className="aspect-square w-full min-w-full shrink-0 snap-center">
+          <div key={src} className="aspect-[4/5] w-full min-w-full shrink-0 snap-center">
             <img src={src} alt={alts[i] ?? ''} className="h-full w-full object-contain" />
           </div>
         ))}
