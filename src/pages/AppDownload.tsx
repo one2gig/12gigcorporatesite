@@ -1,8 +1,18 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { SiteLogo } from '@/components/SiteLogo';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion';
+import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { useI18n } from '../i18n/I18nProvider';
 import { APP_STORE_URL, PLAY_STORE_URL } from '../lib/site';
+
+const REWARDS_TERMS_URL = '/docs/12gig-rewards-terms-v1.3.pdf';
 
 const PROMO_SLIDES = [
   '/app/luck1.jpeg',
@@ -55,6 +65,21 @@ function PlayStoreBadge({ label }: { label: string }) {
       </text>
       <title>{label}</title>
     </svg>
+  );
+}
+
+function FaqAnswer({ answer, link }: { answer: string; link: string }) {
+  if (!link) return <p>{answer}</p>;
+  const at = answer.indexOf(link);
+  if (at < 0) return <p>{answer}</p>;
+  return (
+    <p>
+      {answer.slice(0, at)}
+      <a href="#muat-turun" className="font-semibold text-primary">
+        {link}
+      </a>
+      {answer.slice(at + link.length)}
+    </p>
   );
 }
 
@@ -168,7 +193,8 @@ export default function AppDownload() {
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{p.title}</h1>
           <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">{p.subtitle}</p>
         </div>
-        <div className="flex w-full items-center justify-center gap-2 sm:gap-3">
+        <PromoCarousel alts={p.promoAlts} />
+        <div id="muat-turun" className="flex w-full scroll-mt-28 items-center justify-center gap-2 sm:gap-3">
           {stores.map((store) => (
             <a
               key={store.href}
@@ -182,7 +208,40 @@ export default function AppDownload() {
             </a>
           ))}
         </div>
-        <PromoCarousel alts={p.promoAlts} />
+        <section className="w-full space-y-4 pt-4 text-left">
+          <div className="space-y-2 text-center">
+            <h2 className="text-2xl font-bold tracking-tight">{p.faqTitle}</h2>
+            <p className="text-base leading-relaxed text-muted-foreground">{p.faqIntro}</p>
+          </div>
+          <Accordion className="space-y-3">
+            {p.faqs.map((item, idx) => (
+              <AccordionItem key={item.q} value={`app-faq-${idx}`} className="rounded-2xl border px-6">
+                <AccordionTrigger className="py-5 text-left text-base font-bold hover:no-underline">
+                  {item.q}
+                </AccordionTrigger>
+                <AccordionContent className="pb-5 text-base leading-relaxed text-muted-foreground">
+                  <FaqAnswer answer={item.a} link={item.link} />
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </section>
+        <Button size="lg" className="h-auto w-full whitespace-normal rounded-xl py-4 text-base" asChild>
+          <a href="#muat-turun">{p.joinCta}</a>
+        </Button>
+        <nav aria-label={p.terms} className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
+          <a href={REWARDS_TERMS_URL} target="_blank" rel="noopener noreferrer" className="hover:text-primary">
+            {p.terms}
+          </a>
+          <span aria-hidden>|</span>
+          <Link to="/privacy" className="hover:text-primary">
+            {p.privacy}
+          </Link>
+          <span aria-hidden>|</span>
+          <Link to="/contact" className="hover:text-primary">
+            {p.support}
+          </Link>
+        </nav>
       </div>
     </div>
   );

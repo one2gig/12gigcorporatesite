@@ -39,7 +39,6 @@ export const ms: Dictionary = {
   footer: {
     tagline:
       '12Gig ialah platform ekonomi gig tempatan yang menghubungkan individu berkemahiran dengan pengguna, perniagaan dan organisasi yang memerlukan perkhidmatan.',
-    origin: 'Berasal dari Sabah. Dibina untuk Malaysia.',
     corporate: 'Korporat',
     platform: 'Platform',
     help: 'Bantuan dan Polisi',

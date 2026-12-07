@@ -2149,5 +2149,53 @@ export const pagesMs = {
       'RM1 perbelanjaan layak bersamaan 1 Mata Ganjaran',
       'Lima rujukan layak bersamaan 1 penyertaan cabutan bertuah, maksimum 4 setiap suku tahun',
     ],
+    faqTitle: 'Soalan Lazim (FAQ)',
+    faqIntro: 'Kenali 12Gig dan bagaimana anda boleh menikmati ganjaran.',
+    joinCta: 'Muat turun & Sertai Sekarang',
+    terms: 'Terma & Syarat Penuh',
+    privacy: 'Dasar Privasi',
+    support: 'Sokongan Pelanggan',
+    faqs: [
+      {
+        q: 'Apakah itu 12Gig?',
+        a: '12Gig ialah platform digital yang menghubungkan individu yang menawarkan perkhidmatan (Giggers) dengan pengguna yang memerlukan perkhidmatan (Users). Anda boleh menjana pendapatan dengan menawarkan perkhidmatan atau mendapatkan perkhidmatan mengikut keperluan anda.',
+        link: '',
+      },
+      {
+        q: 'Apakah Program Ganjaran 12Gig?',
+        a: 'Program Ganjaran 12Gig membolehkan anda menikmati baucar cashback, diskaun yuran platform, mengumpul Coins dan berpeluang menyertai Cabutan Bertuah Suku Tahunan, tertakluk kepada syarat kelayakan.',
+        link: '',
+      },
+      {
+        q: 'Adakah saya perlu membayar untuk menyertai program ini?',
+        a: 'Tidak. Pendaftaran dan penyertaan dalam Program Ganjaran 12Gig adalah percuma dan secara sukarela.',
+        link: '',
+      },
+      {
+        q: 'Bagaimanakah saya boleh mendapatkan baucar RM10?',
+        a: 'Jemput rakan menggunakan pautan atau kod rujukan anda. Bagi setiap 3 individu baharu yang berjaya melengkapkan pengesahan identiti (KYC) dan memenuhi syarat kelayakan, anda akan menerima satu baucar cashback RM10. Ganjaran ini boleh diperoleh berulang kali dan digunakan dalam platform 12Gig.',
+        link: '',
+      },
+      {
+        q: 'Bagaimanakah saya boleh mengumpul 12Gig Coins?',
+        a: 'Log masuk setiap hari untuk mengumpul sehingga 105 Coins bagi setiap kitaran lengkap 7 hari. Sebagai User, anda juga boleh memperoleh 1 Coin bagi setiap RM1 perbelanjaan perkhidmatan yang layak. Coins boleh ditebus untuk ganjaran yang tersedia di Coin Shop.',
+        link: '',
+      },
+      {
+        q: 'Bagaimanakah saya boleh mendapatkan diskaun yuran platform?',
+        a: 'Sebagai User, anda boleh memperoleh baucar pengurangan kadar yuran platform sebanyak 3%, 4%, 5% dan 6% (mata peratusan) selepas melengkapkan masing-masing 3, 8, 12 dan 15 tempahan yang layak. Kitaran ganjaran ini akan berulang selepas tempahan ke-15.',
+        link: '',
+      },
+      {
+        q: 'Bagaimanakah saya boleh menyertai Cabutan Bertuah 12Gig?',
+        a: 'Gigger: Setiap 5 rujukan yang disahkan melayakkan anda mendapat 1 penyertaan sementara. Penyertaan diaktifkan apabila anda mencapai nilai perkhidmatan terkumpul sekurang-kurangnya RM50 yang telah diselesaikan dan dibayar dalam suku tahun yang sama. User: Tebus 500 Coins untuk 1 penyertaan. Maksimum 4 penyertaan bagi setiap peranan atau 8 jika anda layak dalam kedua-dua peranan. Pelaksanaan cabutan tertakluk kepada keperluan undang-undang dan peraturan yang berkenaan.',
+        link: '',
+      },
+      {
+        q: 'Bagaimanakah saya boleh mula menyertai Program Ganjaran 12Gig?',
+        a: 'Muat turun aplikasi 12Gig melalui pautan ini, daftar menggunakan kod rujukan yang diberikan, lengkapkan pengesahan identiti (KYC) dan sertai Program Ganjaran melalui aplikasi. Selepas itu, anda boleh mula mengumpul ganjaran mengikut syarat kelayakan.',
+        link: 'pautan ini',
+      },
+    ],
   },
 };

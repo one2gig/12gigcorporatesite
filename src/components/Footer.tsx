@@ -29,7 +29,6 @@ export function Footer() {
               )}
             </NavLink>
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">{t.footer.tagline}</p>
-            <p className="text-sm font-medium">{t.footer.origin}</p>
             <div className="flex items-center gap-4">
               {SOCIAL_LINKS.map(({ label, href, icon: Icon }) => (
                 <a

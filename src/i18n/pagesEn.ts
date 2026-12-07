@@ -2148,5 +2148,53 @@ export const pagesEn = {
       'Earn 1 reward point for every RM1 of eligible spending',
       'Five eligible referrals equal one lucky-draw entry, up to four entries per quarter',
     ],
+    faqTitle: 'Frequently Asked Questions (FAQ)',
+    faqIntro: 'Get to know 12Gig and how you can enjoy rewards.',
+    joinCta: 'Download & Join Now',
+    terms: 'Full Terms & Conditions',
+    privacy: 'Privacy Policy',
+    support: 'Customer Support',
+    faqs: [
+      {
+        q: 'What is 12Gig?',
+        a: '12Gig is a digital platform that connects people who offer services (Giggers) with people who need services (Users). You can earn income by offering services, or get services according to your needs.',
+        link: '',
+      },
+      {
+        q: 'What is the 12Gig Rewards Programme?',
+        a: 'The 12Gig Rewards Programme lets you enjoy cashback vouchers, platform fee discounts, collect Coins, and have a chance to join the Quarterly Lucky Draw, subject to the eligibility terms.',
+        link: '',
+      },
+      {
+        q: 'Do I have to pay to join this programme?',
+        a: 'No. Registration and participation in the 12Gig Rewards Programme are free and voluntary.',
+        link: '',
+      },
+      {
+        q: 'How can I get an RM10 voucher?',
+        a: 'Invite friends using your referral link or code. For every 3 new people who successfully complete identity verification (KYC) and meet the eligibility terms, you receive one RM10 cashback voucher. This reward can be earned repeatedly and used on the 12Gig platform.',
+        link: '',
+      },
+      {
+        q: 'How can I collect 12Gig Coins?',
+        a: 'Log in every day to collect up to 105 Coins for each complete 7-day cycle. As a User, you can also earn 1 Coin for every RM1 of eligible service spending. Coins can be redeemed for rewards available in the Coin Shop.',
+        link: '',
+      },
+      {
+        q: 'How can I get a platform fee discount?',
+        a: 'As a User, you can earn platform fee reduction vouchers of 3%, 4%, 5%, and 6% (percentage points) after completing 3, 8, 12, and 15 eligible bookings respectively. This reward cycle repeats after the 15th booking.',
+        link: '',
+      },
+      {
+        q: 'How can I join the 12Gig Lucky Draw?',
+        a: 'Gigger: Every 5 verified referrals entitle you to 1 provisional entry. The entry is activated when you reach an accumulated service value of at least RM50 that has been completed and paid in the same quarter. User: Redeem 500 Coins for 1 entry. A maximum of 4 entries per role, or 8 if you qualify in both roles. The draw is carried out subject to the applicable legal and regulatory requirements.',
+        link: '',
+      },
+      {
+        q: 'How can I start joining the 12Gig Rewards Programme?',
+        a: 'Download the 12Gig app through this link, register using the referral code provided, complete identity verification (KYC), and join the Rewards Programme through the app. After that, you can start collecting rewards according to the eligibility terms.',
+        link: 'this link',
+      },
+    ],
   },
 };

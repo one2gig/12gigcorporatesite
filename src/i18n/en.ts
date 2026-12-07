@@ -37,7 +37,6 @@ export const en = {
   footer: {
     tagline:
       '12Gig is a local gig-economy platform that connects skilled people with users, businesses, and organisations that need services.',
-    origin: 'From Sabah. Built for Malaysia.',
     corporate: 'Corporate',
     platform: 'Platform',
     help: 'Help and Policies',
