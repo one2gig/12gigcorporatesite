@@ -1,182 +1,81 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Wrench, BarChart4, Users, Heart, MapPin } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { PageHero, SectionBlock } from '../components/PageChrome';
+import { l } from '../content/corp';
+import { Btn, Card, Cta, Heading, Intro, Page, Section, TextBlock, useTx } from '../components/corp/blocks';
+import { MARKETPLACE_URL } from '../lib/site';
+import { companyProfilePath } from '../lib/companyProfile';
 import { useI18n } from '../i18n/I18nProvider';
-import { GIG_WORKERS_ACT_URL, MARKETPLACE_URL } from '../lib/site';
-
-const FIELD_ICONS = [Wrench, Users, Heart, BarChart4, MapPin] as const;
 
 export default function About() {
-  const { t } = useI18n();
-  const a = t.about;
-
+  const tx = useTx();
+  const { locale } = useI18n();
   return (
-    <div className="pt-20">
-      <PageHero
-        crumbs={[{ label: a.badge }]}
-        eyebrow={a.badge}
-        title={a.title}
-        subtitle={
+    <Page>
+      <Intro
+        eye={tx(l('About 12Gig', 'Tentang 12Gig'))}
+        title={tx(l('Connecting skills with income opportunities', 'Menghubungkan kemahiran dengan peluang pendapatan'))}
+        body={tx(
+          l(
+            '12Gig was built to help people with skills reach customers and participate in the services market.',
+            '12Gig dibangunkan untuk membantu individu berkemahiran menjangkau pelanggan dan menyertai pasaran perkhidmatan.',
+          ),
+        )}
+        actions={<Btn href={MARKETPLACE_URL}>{tx(l('Explore the marketplace', 'Terokai marketplace'))}</Btn>}
+      />
+      <Section tone="white">
+        <TextBlock
+          title={tx(l('Closing the market gap', 'Merapatkan jurang pasaran'))}
+          body={tx(
+            l(
+              'Many Malaysians possess skills but lack easy access to customers. At the same time, individuals, businesses and organisations need reliable ways to discover service providers. 12Gig creates a space where those needs can meet.',
+              'Ramai rakyat Malaysia memiliki kemahiran tetapi sukar mendapat pelanggan. Pada masa yang sama, individu, perniagaan dan organisasi memerlukan cara yang lebih mudah untuk menemui penyedia servis. 12Gig menyediakan ruang untuk memenuhi kedua-dua keperluan.',
+            ),
+          )}
+        />
+      </Section>
+      <Section>
+        <Heading
+          eye={tx(l('Our principles', 'Prinsip kami'))}
+          title={tx(l('Building the People’s Economy', 'Membina The People’s Economy'))}
+        />
+        <div className="cg-grid cg-two">
+          <Card
+            icon="people"
+            title={tx(l('Gigger First', 'Gigger First'))}
+            body={tx(
+              l(
+                'Give individuals a way to present services, build a reputation and access demand.',
+                'Beri individu ruang memperkenalkan servis, membina reputasi dan mengakses permintaan.',
+              ),
+            )}
+          />
+          <Card
+            icon="check"
+            title={tx(l('Responsible growth', 'Pertumbuhan bertanggungjawab'))}
+            body={tx(
+              l(
+                'Improve listing quality, customer experience and actual market activity in stages.',
+                'Tingkatkan kualiti penyenaraian, pengalaman pengguna dan aktiviti pasaran sebenar secara berperingkat.',
+              ),
+            )}
+          />
+        </div>
+      </Section>
+      <Cta
+        title={tx(l('Learn more about 12Gig Sdn. Bhd.', 'Kenali 12Gig Sdn. Bhd.'))}
+        body={tx(
+          l(
+            'Explore the company’s approach and opportunities for institutional collaboration.',
+            'Terokai pendekatan syarikat dan peluang kerjasama institusi.',
+          ),
+        )}
+        actions={
           <>
-            <p>{a.heroP1}</p>
-            <p>{a.heroP2}</p>
+            <Btn href={companyProfilePath(locale)}>{tx(l('Company profile', 'Profil syarikat'))}</Btn>
+            <Btn href="/partnerships" kind="secondary">
+              {tx(l('Partnerships', 'Kerjasama'))}
+            </Btn>
           </>
         }
-        primary={{ href: '/what-we-do', label: a.heroCta }}
-        secondary={{ href: MARKETPLACE_URL, label: a.heroSecondary, external: true }}
       />
-
-      <SectionBlock id="siapa-kami" muted eyebrow={a.whoEyebrow} title={a.whoTitle}>
-        <p className="text-lg leading-relaxed text-muted-foreground">{a.whoP1}</p>
-        <p className="text-lg leading-relaxed text-muted-foreground">{a.whoP2}</p>
-        <p className="text-lg leading-relaxed text-muted-foreground">{a.whoP3}</p>
-        <div className="rounded-3xl border bg-background p-8 text-sm leading-relaxed">
-          <p><span className="font-semibold">{a.corpNameLabel}:</span> {a.corpName}</p>
-          <p><span className="font-semibold">{a.corpLocationLabel}:</span> {a.corpLocation}</p>
-          <p><span className="font-semibold">{a.corpPlatformLabel}:</span> 12gig.com</p>
-          <p><span className="font-semibold">{a.corpSiteLabel}:</span> 12gig.my</p>
-        </div>
-        <Link to="/what-we-do#model-12gig" className="inline-flex items-center font-semibold text-primary">
-          {a.whoLink} <ArrowRight className="ml-2 h-4 w-4" />
-        </Link>
-      </SectionBlock>
-
-      <SectionBlock id="kisah-penubuhan" eyebrow={a.originEyebrow} title={a.originTitle}>
-        {a.originParas.map((p) => (
-          <p key={p.slice(0, 24)} className="text-lg leading-relaxed text-muted-foreground">{p}</p>
-        ))}
-        <blockquote className="rounded-[2rem] bg-foreground p-8 text-background sm:p-10">
-          <p className="text-xl font-medium leading-snug">{a.originPrinciple}</p>
-          <p className="mt-4 text-background/75">{a.originPrincipleBody}</p>
-        </blockquote>
-        <Button className="rounded-full" asChild>
-          <Link to="/what-we-do#gigger-first">{a.originCta}</Link>
-        </Button>
-      </SectionBlock>
-
-      <SectionBlock id="mengapa-sekarang" muted eyebrow={a.nowEyebrow} title={a.nowTitle}>
-        {a.nowParas.map((p) => (
-          <p key={p.slice(0, 24)} className="text-lg leading-relaxed text-muted-foreground">{p}</p>
-        ))}
-        <a
-          href={GIG_WORKERS_ACT_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center font-semibold text-primary"
-        >
-          {a.nowLink} <ArrowRight className="ml-2 h-4 w-4" />
-        </a>
-      </SectionBlock>
-
-      <SectionBlock id="cabaran-pasaran" eyebrow={a.challengesEyebrow} title={a.challengesTitle}>
-        <div className="grid gap-4 sm:grid-cols-2">
-          {a.challenges.map((item) => (
-            <div key={item.title} className="rounded-3xl border p-6">
-              <h3 className="text-lg font-bold">{item.title}</h3>
-              <p className="mt-2 text-muted-foreground">{item.desc}</p>
-            </div>
-          ))}
-        </div>
-        <Button className="rounded-full" asChild>
-          <Link to="/what-we-do#penyelesaian-12gig">{a.challengesCta}</Link>
-        </Button>
-      </SectionBlock>
-
-      <SectionBlock id="misi-visi" muted title={a.missionTitle}>
-        <div className="grid gap-6 md:grid-cols-3">
-          {a.missionItems.map((item) => (
-            <div key={item.title} className="rounded-3xl border bg-background p-6">
-              <h3 className="font-bold text-primary">{item.title}</h3>
-              <p className="mt-3 text-muted-foreground">{item.desc}</p>
-            </div>
-          ))}
-        </div>
-        <Button className="rounded-full" asChild>
-          <Link to="/impact">{a.missionCta}</Link>
-        </Button>
-      </SectionBlock>
-
-      <SectionBlock id="prinsip-kami" eyebrow={a.principlesEyebrow} title={a.principlesTitle}>
-        <div className="space-y-4">
-          {a.principles.map((item) => (
-            <div key={item.title} className="rounded-3xl border p-6">
-              <h3 className="text-lg font-bold">{item.title}</h3>
-              <p className="mt-2 text-muted-foreground">{item.desc}</p>
-            </div>
-          ))}
-        </div>
-        <Link to="/impact#kaedah-pengukuran" className="inline-flex items-center font-semibold text-primary">
-          {a.principlesLink} <ArrowRight className="ml-2 h-4 w-4" />
-        </Link>
-      </SectionBlock>
-
-      <SectionBlock id="kelainan-12gig" muted eyebrow={a.diffEyebrow} title={a.diffTitle}>
-        <p className="text-lg leading-relaxed text-muted-foreground">{a.diffIntro}</p>
-        <div className="grid gap-4 sm:grid-cols-2">
-          {a.ecosystems.map((item, idx) => {
-            const Icon = FIELD_ICONS[idx] ?? Users;
-            return (
-              <div key={item.title} className="flex gap-4 rounded-3xl border bg-background p-6">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                  <Icon className="h-5 w-5" />
-                </span>
-                <div>
-                  <h3 className="font-bold">{item.title}</h3>
-                  <p className="mt-1 text-sm text-muted-foreground">{item.desc}</p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-        <p className="text-muted-foreground">{a.diffOutro}</p>
-        <div className="flex flex-col gap-3 sm:flex-row">
-          <Button className="rounded-full" asChild>
-            <Link to="/what-we-do">{a.diffCta}</Link>
-          </Button>
-          <Button variant="outline" className="rounded-full" asChild>
-            <a href={MARKETPLACE_URL} target="_blank" rel="noopener noreferrer">{a.diffSecondary}</a>
-          </Button>
-        </div>
-      </SectionBlock>
-
-      <SectionBlock id="perjalanan-12gig" eyebrow={a.journeyEyebrow} title={a.journeyTitle}>
-        <div className="space-y-6">
-          {a.journey.map((item) => (
-            <div key={item.year} className="border-l-4 border-primary pl-6">
-              <p className="font-bold">{item.year}</p>
-              <p className="mt-2 text-muted-foreground">{item.desc}</p>
-            </div>
-          ))}
-        </div>
-        <Button className="rounded-full" asChild>
-          <Link to="/impact#perkembangan">{a.journeyCta}</Link>
-        </Button>
-      </SectionBlock>
-
-      <SectionBlock id="kepimpinan" muted eyebrow={a.teamEyebrow} title={a.teamTitle}>
-        <p className="text-lg leading-relaxed text-muted-foreground">{a.teamP1}</p>
-        <p className="text-lg leading-relaxed text-muted-foreground">{a.teamP2}</p>
-      </SectionBlock>
-
-      <section className="bg-foreground py-24 text-background">
-        <div className="container mx-auto max-w-3xl space-y-8 px-4 text-center">
-          <h2 className="text-3xl font-bold sm:text-4xl">{a.ctaTitle}</h2>
-          <p className="text-lg text-white/70">{a.ctaBody}</p>
-          <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Button size="lg" className="rounded-full" asChild>
-              <Link to="/what-we-do">{a.ctaPrimary}</Link>
-            </Button>
-            <Button size="lg" variant="outline" className="rounded-full border-white/25 bg-white/5 text-white hover:bg-white/15 hover:text-white" asChild>
-              <Link to="/impact">{a.ctaSecondary}</Link>
-            </Button>
-          </div>
-          <Link to="/partnerships" className="inline-block text-sm font-semibold text-primary">
-            {a.ctaLink}
-          </Link>
-        </div>
-      </section>
-    </div>
+    </Page>
   );
 }

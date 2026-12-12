@@ -60,7 +60,6 @@ export const en = {
     heroTitleAfter: '',
     heroSubtitle:
       '12Gig connects skilled individuals with people, businesses, and organisations that need services.',
-    heroOrigin: 'From Sabah. Built for Malaysia.',
     becomeGigger: 'Register as a Gigger',
     findServices: 'Find Services',
     learnAbout: 'Get to Know 12Gig',

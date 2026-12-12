@@ -186,7 +186,7 @@ export default function AppDownload() {
       ];
 
   return (
-    <div className="flex flex-col items-center px-5 py-12 text-center sm:py-16">
+    <div id="rewards" className="flex flex-col items-center px-5 py-12 text-center sm:py-16">
       <div className="flex w-full max-w-xl flex-col items-center gap-5">
         <SiteLogo size="lg" className="h-20 w-20" />
         <div className="space-y-3">

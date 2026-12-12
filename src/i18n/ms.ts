@@ -62,7 +62,6 @@ export const ms: Dictionary = {
     heroTitleAfter: '',
     heroSubtitle:
       '12Gig menghubungkan individu berkemahiran dengan pengguna, perniagaan dan organisasi yang memerlukan perkhidmatan.',
-    heroOrigin: 'Berasal dari Sabah. Dibina untuk Malaysia.',
     becomeGigger: 'Daftar sebagai Gigger',
     findServices: 'Cari Perkhidmatan',
     learnAbout: 'Kenali 12Gig',

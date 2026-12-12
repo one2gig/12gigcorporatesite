@@ -40,7 +40,7 @@ function StoryIndex() {
   const s = t.stories;
 
   return (
-    <div className="pt-20">
+    <div>
       <header className="border-b bg-foreground text-background">
         <div className="container mx-auto max-w-3xl space-y-6 px-4 py-20 text-center sm:py-28">
           <p className="text-sm text-white/60">
@@ -94,7 +94,7 @@ function StoryArticle({ story, badge }: { story: StoryItem; badge: string }) {
   const heroSrc = story.teamSrc || story.portraitSrc;
 
   return (
-    <article className="pt-20">
+    <article>
       <header className="relative isolate overflow-hidden bg-foreground text-background">
         {heroSrc ? (
           <img

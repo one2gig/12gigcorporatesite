@@ -1,4 +1,5 @@
 import React from 'react';
+import { AnnouncementBar } from './AnnouncementBar';
 import { Navbar } from './Navbar';
 import { Footer } from './Footer';
 import { useLocation } from 'react-router-dom';
@@ -54,7 +55,8 @@ export function Layout({ children }: LayoutProps) {
   }, [pathname, hash]);
 
   return (
-    <div className="flex min-h-screen flex-col selection:bg-primary/20">
+    <div className="cg-shell flex min-h-screen flex-col">
+      <AnnouncementBar />
       <Navbar />
       <main className="flex-1">{children}</main>
       <Footer />

@@ -59,7 +59,7 @@ export default function News() {
   };
 
   return (
-    <div className="pt-20">
+    <div>
       <PageHero
         crumbs={[{ label: p.badge }]}
         eyebrow={p.badge}

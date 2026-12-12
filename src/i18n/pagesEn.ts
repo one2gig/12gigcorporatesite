@@ -9,7 +9,7 @@ export const pagesEn = {
     heroCta: 'See What We Do',
     heroSecondary: 'Explore the 12Gig Platform',
     whoEyebrow: 'Company and Platform',
-    whoTitle: 'Founded in Sabah. Built for Malaysia.',
+    whoTitle: 'Connecting skills with income opportunities',
     whoP1:
       '12Gig Sdn. Bhd. is a technology company building a digital ecosystem for the services market and the gig economy.',
     whoP2:
@@ -1971,7 +1971,7 @@ export const pagesEn = {
     intro:
       '12Gig is a Gigger-centred services marketplace that connects independent service providers with individuals, families, businesses, and institutions that need their work.',
     intro2:
-      'Based in Sabah and built for the Malaysian market, 12Gig helps Giggers create a profile, showcase skills, set service offerings and prices, receive bookings, and build reputation through transactions and customer reviews.',
+      '12Gig helps Giggers create a profile, showcase skills, set service offerings and prices, receive bookings, and build reputation through transactions and customer reviews.',
     exploreCta: 'Explore the 12Gig Platform',
     partnerCta: 'Propose a Partnership',
     downloadPdf: 'Download Company Profile',
@@ -1982,7 +1982,7 @@ export const pagesEn = {
     whoParas: [
       '12Gig Sdn. Bhd. was established to close a clear gap in the gig economy. Many independent workers and service providers have skills that can generate income, yet they still rely on personal networks, social media, and unstructured arrangements to find customers.',
       '12Gig builds a more organised digital marketplace. Through the platform, Giggers can introduce themselves, describe their scope of work, offer prices, and build a service record. Users can search, compare, and choose providers based on their needs.',
-      'Our approach begins in Sabah, with the aspiration to grow as a services platform that remains relevant to communities across Malaysia.',
+      'The aim is to grow as a services platform that stays useful to the communities it serves.',
     ],
     problemEyebrow: 'The Problem We Address',
     problemTitle: 'Skills exist. A structured channel is still missing.',

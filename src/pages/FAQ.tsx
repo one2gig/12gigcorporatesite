@@ -1,72 +1,28 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from '@/components/ui/accordion';
-import { Button } from '@/components/ui/button';
-import { PageHero, SectionBlock } from '../components/PageChrome';
-import { useI18n } from '../i18n/I18nProvider';
+import { l } from '../content/corp';
+import { Btn, Cta, FaqList, Intro, Page, Section, useTx } from '../components/corp/blocks';
 
 export default function FAQ() {
-  const { t } = useI18n();
-  const p = t.faq;
-
+  const tx = useTx();
   return (
-    <div className="pt-20">
-      <PageHero
-        crumbs={[{ label: p.badge }]}
-        eyebrow={p.badge}
-        title={p.title}
-        subtitle={<p>{p.intro}</p>}
-        primary={{ href: '#topik', label: p.heroCta }}
-        secondary={{ href: '/contact', label: p.heroSecondary }}
+    <Page>
+      <Intro
+        eye={tx(l('Help centre', 'Pusat bantuan'))}
+        title={tx(l('Frequently asked questions', 'Soalan lazim'))}
+        body={tx(
+          l(
+            'Learn how 12Gig works, how to join and where to get support.',
+            'Ketahui cara 12Gig berfungsi, cara menyertai dan tempat mendapatkan bantuan.',
+          ),
+        )}
       />
-
-      <SectionBlock id="topik" muted eyebrow={p.topicsTitle} title={p.topicsTitle}>
-        <div className="flex flex-wrap gap-2">
-          {p.groups.map((group) => (
-            <Button key={group.id} variant="outline" className="rounded-full" asChild>
-              <a href={`#${group.id}`}>{group.title}</a>
-            </Button>
-          ))}
-        </div>
-      </SectionBlock>
-
-      {p.groups.map((group, idx) => (
-        <React.Fragment key={group.id}>
-          <SectionBlock id={group.id} muted={idx % 2 === 1} title={group.title}>
-            <Accordion className="space-y-3">
-              {group.items.map((item, itemIdx) => (
-                <AccordionItem
-                  key={item.q}
-                  value={`${group.id}-${itemIdx}`}
-                  className="rounded-2xl border px-6"
-                >
-                  <AccordionTrigger className="py-5 text-left text-base font-bold hover:no-underline">
-                    {item.q}
-                  </AccordionTrigger>
-                  <AccordionContent className="pb-5 text-base leading-relaxed text-muted-foreground">
-                    {item.a}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
-          </SectionBlock>
-        </React.Fragment>
-      ))}
-
-      <section className="bg-foreground py-24 text-background">
-        <div className="container mx-auto max-w-3xl space-y-8 px-4 text-center">
-          <h2 className="text-3xl font-bold">{p.stillTitle}</h2>
-          <p className="text-white/70">{p.stillBody}</p>
-          <Button size="lg" className="rounded-full" asChild>
-            <Link to="/contact">{p.contactSupport}</Link>
-          </Button>
-        </div>
-      </section>
-    </div>
+      <Section tone="white">
+        <FaqList />
+      </Section>
+      <Cta
+        title={tx(l('Need more help?', 'Perlukan bantuan lanjut?'))}
+        body={tx(l('Get in touch with the 12Gig team.', 'Hubungi pasukan 12Gig.'))}
+        actions={<Btn href="/contact">{tx(l('Contact support', 'Hubungi sokongan'))}</Btn>}
+      />
+    </Page>
   );
 }

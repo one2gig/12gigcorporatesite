@@ -9,7 +9,7 @@ export const pagesMs = {
     heroCta: 'Lihat Apa Kami Lakukan',
     heroSecondary: 'Terokai Platform 12Gig',
     whoEyebrow: 'Syarikat dan Platform',
-    whoTitle: 'Diasaskan di Sabah. Dibina untuk Malaysia.',
+    whoTitle: 'Menghubungkan kemahiran dengan peluang pendapatan',
     whoP1:
       '12Gig Sdn. Bhd. ialah syarikat teknologi yang membina ekosistem digital untuk pasaran perkhidmatan dan ekonomi gig.',
     whoP2:
@@ -1972,7 +1972,7 @@ export const pagesMs = {
     intro:
       '12Gig ialah platform pasaran perkhidmatan berteraskan Gigger yang menghubungkan penyedia perkhidmatan bebas dengan individu, keluarga, perniagaan dan institusi yang memerlukan khidmat mereka.',
     intro2:
-      'Berpangkalan di Sabah dan dibangunkan untuk pasaran Malaysia, 12Gig membantu Gigger membina profil, mempamerkan kemahiran, menetapkan penawaran perkhidmatan dan harga, menerima tempahan serta membina reputasi melalui transaksi dan penilaian pelanggan.',
+      '12Gig membantu Gigger membina profil, mempamerkan kemahiran, menetapkan penawaran perkhidmatan dan harga, menerima tempahan serta membina reputasi melalui transaksi dan penilaian pelanggan.',
     exploreCta: 'Terokai Platform 12Gig',
     partnerCta: 'Cadangkan Kerjasama',
     downloadPdf: 'Muat Turun Profil Syarikat',
@@ -1983,7 +1983,7 @@ export const pagesMs = {
     whoParas: [
       '12Gig Sdn. Bhd. ditubuhkan untuk menangani satu jurang nyata dalam ekonomi gig. Ramai pekerja bebas dan penyedia perkhidmatan mempunyai kemahiran yang boleh menjana pendapatan, tetapi mereka masih bergantung pada rangkaian peribadi, media sosial dan urusan tidak berstruktur untuk mendapatkan pelanggan.',
       '12Gig membina saluran pasaran digital yang lebih tersusun. Melalui platform ini, Gigger boleh memperkenalkan diri, menerangkan skop kerja, menawarkan harga dan membina rekod perkhidmatan. Pengguna pula boleh mencari, membandingkan dan memilih penyedia berdasarkan keperluan mereka.',
-      'Pendekatan kami bermula dari Sabah, dengan aspirasi untuk berkembang sebagai platform perkhidmatan yang relevan kepada masyarakat di seluruh Malaysia.',
+      'Matlamatnya ialah berkembang sebagai platform perkhidmatan yang kekal berguna kepada masyarakat yang dilayaninya.',
     ],
     problemEyebrow: 'Masalah yang Kami Tangani',
     problemTitle: 'Kemahiran ada. Saluran yang tersusun masih kurang.',
